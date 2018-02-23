@@ -5,3 +5,7 @@ I've tried to break down as much about the custom functionality within this app 
 
 ## Documentation
 Coming Soon
+
+***
+
+Project Acorn SSR | Copyright 2017-2018 by [jomurgel](https://jomurgel.com).
